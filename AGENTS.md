@@ -15,7 +15,7 @@ Run them before you call a change done.
 
 | To change | Edit |
 | --- | --- |
-| The public API | `src/main/java/com/valxel/library/` (`Identifiers.java` is the example) |
+| The public API | `src/main/java/com/vrixel/library/` (`Identifiers.java` is the example) |
 | Dependencies | `gradle/libs.versions.toml`; `api` only for types in the public API, otherwise `implementation` |
 
 ## Conventions
